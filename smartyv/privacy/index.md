@@ -5,7 +5,7 @@ title: SmartyV Privacy Policy
 
 # SmartyV Privacy Policy
 
-Last updated: 2026-12-15
+Last updated: 2026-12-30
 
 ## Who we are
 SmartyV is an Android TV / Google TV app published by BeSmarty, an individual developer. Contact: rafaelborja@gmail.com. Website: https://rafaelborja.github.io/besmarty/smartyv/
@@ -27,6 +27,7 @@ SmartyV turns your Android TV, Google TV or streaming box into a Matter smart-ho
 - **Matter and your network.** Matter controllers you pair with exchange commands and status with the TV on your local network. Pairing credentials are stored in the app's private storage. If you use a cloud-linked controller (for example Google Home), that controller's own privacy policy applies to what it stores.
 - **Device identifier.** SmartyV reports a serial number to Matter controllers. It is a 16-character code derived from your device's Android ID by a one-way hash; it is not your hardware serial number.
 - **Installed apps.** SmartyV lists the apps you can open on the TV so controllers can start them. This stays on your network.
+- **Buttons of your remote (optional, off by default).** If you turn on "SmartyV remote buttons" in the TV's accessibility settings, SmartyV sees which button of the remote is pressed, to do what you chose for it: open an app, or tell your smart home over your local network. It cannot read the screen. SmartyV does not save the buttons and sends nothing to the developer. Presses sent to your smart home can appear for a short time in the TV's own temporary system log; logs you save from SmartyV leave them out. You can turn it off at any time in the TV's settings.
 - **Logs.** The app's logs stay on your TV. An optional "Save logs" mode writes them to the app's folder; nothing is uploaded.
 
 ## What stays on the device
@@ -43,12 +44,13 @@ SmartyV is not directed to children and does not knowingly collect any personal 
 - Record audio: sound detection and clip audio.
 - Internet and network state: local network communication with Matter controllers and optional Google Drive upload.
 - Wi-Fi multicast and Wi-Fi state: discover and be discovered by Matter controllers.
-- Bluetooth (connect, advertise): pairing (commissioning) over Bluetooth.
+- Bluetooth (connect, advertise): pairing (commissioning) over Bluetooth, and your remote: read its battery, make it beep, and load your TV brand's infrared codes into it when you ask.
 - Foreground service (connected device, camera, microphone): keep the Matter server and the optional camera/microphone running while the TV is on.
 - Receive boot completed: start after the TV restarts.
 - Wake lock and turn screen on: wake the screen to show a message.
 - Display over other apps: show on-screen messages and alerts.
 - Notification access (optional): read media sessions to report "now playing"; notification content is not read.
+- Accessibility service (optional): see which button of the remote is pressed, as described above. It cannot read the screen.
 
 ## Changes
 We will post changes on this page and change the date above.
